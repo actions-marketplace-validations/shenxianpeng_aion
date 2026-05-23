@@ -23,7 +23,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install git-cliff
-        uses: taiki-e/install-action@cca35edeb1d01366c2843b68fc3ca441446d73d3  # v2.77.1
+        uses: taiki-e/install-action@f48d2f8ba2b452934c948b7be1a768079c3632ff  # v2.79.6
         with:
           tool: git-cliff
 
